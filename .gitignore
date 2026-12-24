@@ -1,0 +1,4 @@
+__pycache__/
+
+# Real channel logs stay out of this public repository
+/logs/

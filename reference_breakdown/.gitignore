@@ -1,0 +1,6 @@
+# Reference videos belong to other people. Keep them, and stills taken from
+# them, out of this public repository.
+/references/
+/work/
+__pycache__/
+.pytest_cache/

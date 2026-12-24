@@ -1,0 +1,181 @@
+{
+  "sample": true,
+  "videos": [
+    {
+      "id": "sample-on-beat-fast",
+      "file": "sample-on-beat-fast.mp4",
+      "why": "SAMPLE: your one line on why you like this video goes here",
+      "length_s": 16.0,
+      "cuts_s": [
+        2.2,
+        4.2,
+        6.2,
+        8.2,
+        10.2,
+        12.2,
+        14.2
+      ],
+      "cuts_per_10s": 4.37,
+      "time_to_first_cut_s": 2.2,
+      "music": "measured",
+      "beat_clarity": 1.0,
+      "beats_per_minute": 120,
+      "beat_sync": {
+        "median_offset_ms": 3,
+        "on_beat_share": 1.0,
+        "expected_by_chance": 0.28
+      },
+      "stills": {
+        "hook": [
+          "stills/sample-on-beat-fast/hook-000.00s.jpg",
+          "stills/sample-on-beat-fast/hook-000.50s.jpg",
+          "stills/sample-on-beat-fast/hook-001.00s.jpg",
+          "stills/sample-on-beat-fast/hook-001.50s.jpg",
+          "stills/sample-on-beat-fast/hook-002.00s.jpg"
+        ],
+        "middle": [
+          "stills/sample-on-beat-fast/middle-003.20s.jpg",
+          "stills/sample-on-beat-fast/middle-005.12s.jpg",
+          "stills/sample-on-beat-fast/middle-007.04s.jpg",
+          "stills/sample-on-beat-fast/middle-008.96s.jpg",
+          "stills/sample-on-beat-fast/middle-010.88s.jpg",
+          "stills/sample-on-beat-fast/middle-012.80s.jpg"
+        ],
+        "ending": [
+          "stills/sample-on-beat-fast/ending-013.97s.jpg",
+          "stills/sample-on-beat-fast/ending-014.97s.jpg",
+          "stills/sample-on-beat-fast/ending-015.97s.jpg"
+        ]
+      }
+    },
+    {
+      "id": "sample-on-beat-slow",
+      "file": "sample-on-beat-slow.mp4",
+      "why": "SAMPLE: your one line on why you like this video goes here",
+      "length_s": 20.0,
+      "cuts_s": [
+        2.867,
+        5.533,
+        8.2,
+        10.867,
+        13.533,
+        16.2,
+        18.867
+      ],
+      "cuts_per_10s": 3.5,
+      "time_to_first_cut_s": 2.867,
+      "music": "measured",
+      "beat_clarity": 0.88,
+      "beats_per_minute": 91,
+      "beat_sync": {
+        "median_offset_ms": 3,
+        "on_beat_share": 1.0,
+        "expected_by_chance": 0.212
+      },
+      "stills": {
+        "hook": [
+          "stills/sample-on-beat-slow/hook-000.00s.jpg",
+          "stills/sample-on-beat-slow/hook-000.50s.jpg",
+          "stills/sample-on-beat-slow/hook-001.00s.jpg",
+          "stills/sample-on-beat-slow/hook-001.50s.jpg",
+          "stills/sample-on-beat-slow/hook-002.00s.jpg"
+        ],
+        "middle": [
+          "stills/sample-on-beat-slow/middle-004.00s.jpg",
+          "stills/sample-on-beat-slow/middle-006.40s.jpg",
+          "stills/sample-on-beat-slow/middle-008.80s.jpg",
+          "stills/sample-on-beat-slow/middle-011.20s.jpg",
+          "stills/sample-on-beat-slow/middle-013.60s.jpg",
+          "stills/sample-on-beat-slow/middle-016.00s.jpg"
+        ],
+        "ending": [
+          "stills/sample-on-beat-slow/ending-017.97s.jpg",
+          "stills/sample-on-beat-slow/ending-018.97s.jpg",
+          "stills/sample-on-beat-slow/ending-019.97s.jpg"
+        ]
+      }
+    },
+    {
+      "id": "sample-off-beat",
+      "file": "sample-off-beat.mp4",
+      "why": "SAMPLE: your one line on why you like this video goes here",
+      "length_s": 18.0,
+      "cuts_s": [
+        2.9,
+        6.4,
+        9.1,
+        13.4
+      ],
+      "cuts_per_10s": 2.22,
+      "time_to_first_cut_s": 2.9,
+      "music": "measured",
+      "beat_clarity": 0.92,
+      "beats_per_minute": 99,
+      "beat_sync": {
+        "median_offset_ms": 148,
+        "on_beat_share": 0.25,
+        "expected_by_chance": 0.232
+      },
+      "stills": {
+        "hook": [
+          "stills/sample-off-beat/hook-000.00s.jpg",
+          "stills/sample-off-beat/hook-000.50s.jpg",
+          "stills/sample-off-beat/hook-001.00s.jpg",
+          "stills/sample-off-beat/hook-001.50s.jpg",
+          "stills/sample-off-beat/hook-002.00s.jpg"
+        ],
+        "middle": [
+          "stills/sample-off-beat/middle-003.60s.jpg",
+          "stills/sample-off-beat/middle-005.76s.jpg",
+          "stills/sample-off-beat/middle-007.92s.jpg",
+          "stills/sample-off-beat/middle-010.08s.jpg",
+          "stills/sample-off-beat/middle-012.24s.jpg",
+          "stills/sample-off-beat/middle-014.40s.jpg"
+        ],
+        "ending": [
+          "stills/sample-off-beat/ending-015.97s.jpg",
+          "stills/sample-off-beat/ending-016.97s.jpg",
+          "stills/sample-off-beat/ending-017.97s.jpg"
+        ]
+      }
+    },
+    {
+      "id": "sample-no-music",
+      "file": "sample-no-music.mp4",
+      "why": "SAMPLE: your one line on why you like this video goes here",
+      "length_s": 12.0,
+      "cuts_s": [
+        5.0
+      ],
+      "cuts_per_10s": 0.83,
+      "time_to_first_cut_s": 5.0,
+      "music": "no audio track",
+      "beat_clarity": null,
+      "beats_per_minute": null,
+      "beat_sync": null,
+      "stills": {
+        "hook": [
+          "stills/sample-no-music/hook-000.00s.jpg",
+          "stills/sample-no-music/hook-000.50s.jpg",
+          "stills/sample-no-music/hook-001.00s.jpg",
+          "stills/sample-no-music/hook-001.50s.jpg",
+          "stills/sample-no-music/hook-002.00s.jpg"
+        ],
+        "middle": [
+          "stills/sample-no-music/middle-002.40s.jpg",
+          "stills/sample-no-music/middle-003.84s.jpg",
+          "stills/sample-no-music/middle-005.28s.jpg",
+          "stills/sample-no-music/middle-006.72s.jpg",
+          "stills/sample-no-music/middle-008.16s.jpg",
+          "stills/sample-no-music/middle-009.60s.jpg"
+        ],
+        "ending": [
+          "stills/sample-no-music/ending-009.97s.jpg",
+          "stills/sample-no-music/ending-010.97s.jpg",
+          "stills/sample-no-music/ending-011.97s.jpg"
+        ]
+      }
+    }
+  ],
+  "failed": []
+}

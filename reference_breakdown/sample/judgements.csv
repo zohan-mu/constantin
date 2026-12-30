@@ -1,0 +1,5 @@
+video,hook_type,caption_style,caption_position,ending_type,filled_by,notes
+sample-on-beat-fast,action_moment,short_phrases,lower_third,abrupt_stop,sample generator,Placeholder value to show the format
+sample-on-beat-slow,action_moment,short_phrases,lower_third,abrupt_stop,sample generator,Placeholder value to show the format
+sample-off-beat,text_on_screen,short_phrases,lower_third,fade_to_black,sample generator,Placeholder value to show the format
+sample-no-music,,none,none,abrupt_stop,sample generator,Placeholder value to show the format
